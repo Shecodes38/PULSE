@@ -1,0 +1,165 @@
+.global-intelligence {
+    margin: 24px 0;
+    padding: 24px;
+    border: 1px solid rgba(34, 200, 255, 0.18);
+    border-radius: 16px;
+    background:
+      radial-gradient(
+        circle at 90% 0%,
+        rgba(34, 120, 255, 0.12),
+        transparent 40%
+      ),
+      #081a35;
+    overflow: hidden;
+  }
+  
+  .global-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 22px;
+  }
+  
+  .global-heading h3 {
+    margin: 5px 0;
+    color: #edf4ff;
+    font-size: 21px;
+  }
+  
+  .global-description {
+    margin: 5px 0 0;
+    color: #829bbd;
+    font-size: 12px;
+  }
+  
+  .global-live {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid rgba(49, 214, 154, 0.25);
+    border-radius: 30px;
+    color: #31d69a;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    white-space: nowrap;
+  }
+  
+  .global-live-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #31d69a;
+    box-shadow: 0 0 12px #31d69a;
+    animation: global-pulse 1.5s infinite;
+  }
+  
+  .global-counter-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+  
+  .global-counter-card {
+    min-width: 0;
+    padding: 19px 16px;
+    border: 1px solid rgba(112, 164, 220, 0.14);
+    border-radius: 12px;
+    background: rgba(12, 36, 68, 0.8);
+    transition: border-color 0.2s, transform 0.2s;
+  }
+  
+  .global-counter-card:hover {
+    border-color: rgba(34, 200, 255, 0.5);
+    transform: translateY(-3px);
+  }
+  
+  .global-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .global-card-icon {
+    font-size: 23px;
+  }
+  
+  .global-card-indicator {
+    color: #31d69a;
+    font-size: 9px;
+  }
+  
+  .global-card-label {
+    margin: 18px 0 8px;
+    color: #91a9c9;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+  }
+  
+  .global-card-value {
+    display: block;
+    color: #39c8ff;
+    font-size: clamp(19px, 2vw, 27px);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+  }
+  
+  .global-card-description {
+    margin: 9px 0 0;
+    color: #7189a8;
+    font-size: 11px;
+  }
+  
+  .global-counter-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    color: #7189a8;
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+  
+  @keyframes global-pulse {
+    50% {
+      opacity: 0.4;
+      box-shadow: 0 0 3px #31d69a;
+    }
+  }
+  
+  @media (max-width: 900px) {
+    .global-counter-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  
+  @media (max-width: 520px) {
+    .global-intelligence {
+      padding: 17px;
+    }
+  
+    .global-heading {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+  
+    .global-counter-grid {
+      gap: 10px;
+    }
+  
+    .global-counter-card {
+      padding: 14px 11px;
+    }
+  
+    .global-card-value {
+      font-size: 19px;
+    }
+  }
